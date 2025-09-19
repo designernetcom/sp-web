@@ -143,13 +143,13 @@
     <div class="others-option-for-responsive">
       <!-- Container -->
       <div class="container">
-        <div class="dot-menu">
+        <!-- <div class="dot-menu">
           <div class="inner">
             <div class="circle circle-one"></div>
             <div class="circle circle-two"></div>
             <div class="circle circle-three"></div>
           </div>
-        </div>
+        </div> -->
         <!-- Container -->
         <div class="container">
           <div class="option-inner">
@@ -178,77 +178,424 @@
 
 
 
-    <!-- Hero -->
-  <div class="hero-1 oh pos-rel" style="background: url('images/hero/banner-bg.png')">
-    <!-- container -->
-    <div class="container">
-      <!-- row -->
-      <div class="row align-items-center">
-        <!-- col -->
-        <div class="col-lg-5">
-          <div class="hero-1-content wow fadeInLeft animated">
-            <!-- <h5 class="cate wow fadeInUp animated" data-wow-delay="0.2s">
-                #Bank Loan
-              </h5> -->
-            <h1 class="title wow fadeInUp animated" data-wow-delay="0.4s">
-              Personal Loan
-            </h1>
-            <h4>Best Personal Loan with low interest rates provider</h4>
-            <!-- <p class="wow fadeInUp animated" data-wow-delay="0.6s">
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-              </p> -->
-            <div class="hero-1-button-group">
-  <a href="#loan-popup" class="btn theme-btn-1 wow fadeInUp animated" data-wow-delay="0.8s" style="width: 40%;">
-    Apply <i class="uil uil-angle-right-b ml-2 mb-2"></i>
-  </a>
+
+
+
+<!-- Hero Section -->
+<div class="hero-1 oh pos-rel" style="background: url('images/hero/banner-bg.png') center/cover no-repeat;">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <!-- Hero Left Content -->
+      <div class="col-lg-5">
+        <div class="hero-1-content wow fadeInLeft animated">
+          <h1 class="title wow fadeInUp animated" data-wow-delay="0.4s">
+            Personal Loan
+          </h1>
+          <h4>Best Personal Loan with low interest rates provider</h4>
+
+          <!-- Apply Button -->
+          <div class="hero-1-button-group">
+            <a href="#business-loan-popup" class="btn theme-btn-1 wow fadeInUp animated" data-wow-delay="0.8s" style="width: 40%;">
+              Apply <i class="uil uil-angle-right-b ml-2 mb-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Right Image -->
+      <div class="col-lg-7 d-lg-block">
+        <div class="hero-1-thumb-15 wow fadeInUp animated" data-wow-delay="0.4s">
+          <img class="img-fluid wow fadeInRight animated" src="images/banner/personal_loan-banner.png" alt="Business Loan Banner" />
+        </div>
+      </div>
+
+    </div>
+  </div>
 </div>
 
 <!-- Popup Modal -->
-<div id="loan-popup" class="popup-overlay">
-  <div class="popup">
-    <a href="#" class="close-btn">&times;</a>
+<div id="business-loan-popup" class="loan-popup-overlay">
+  <div class="loan-popup-box">
+    <a href="#" class="loan-close-btn">&times;</a>
 
-    <form class="loan-form">
-      <h2>Apply For Business Loan</h2>
+    <form class="business-loan-form">
+      <h3 class="loan-title">Apply For Personal Loan</h3>
 
-      <div class="input-group">
-        <div class="icon">👤</div>
+      <div class="loan-input-group">
+        <div class="loan-icon">👤</div>
         <input type="text" placeholder="Full Name" required>
       </div>
 
-      <div class="input-group">
-        <div class="icon">+91</div>
+      <div class="loan-input-group">
+        <div class="loan-icon">+91</div>
         <input type="tel" placeholder="Mobile Number" required>
       </div>
 
-      <div class="input-group">
-        <div class="icon">📍</div>
+      <div class="loan-input-group">
+        <div class="loan-icon">📍</div>
         <input type="text" placeholder="City" required>
       </div>
 
-      <div class="input-group">
-        <div class="icon">₹</div>
+      <div class="loan-input-group">
+        <div class="loan-icon">₹</div>
         <input type="number" placeholder="Monthly Income" required>
       </div>
 
-      <div class="input-group">
-        <div class="icon">₹</div>
+      <div class="loan-input-group">
+        <div class="loan-icon">₹</div>
         <input type="number" placeholder="Loan Amount" required>
       </div>
 
-      <div class="checkbox">
+      <div class="loan-checkbox">
         <input type="checkbox" required>
         <label>I authorize Apnarupee and its partners to contact me. This overrides my number being in the NDNC registry.</label>
       </div>
 
-      <button type="submit" class="btn">Apply</button>
+      <button type="submit" class="loan-btn">Apply</button>
     </form>
   </div>
 </div>
 
+
+
+
+
 <style>
-/* Popup Overlay */
-.popup-overlay {
+  /* Full Page Centering using wrapper */
+  .page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #eaf2fc;
+    padding: 15px;
+  }
+  /* Mobile view for screens <= 480px */
+@media screen and (max-width: 480px) {
+    .page-wrapper {
+
+        margin-bottom: -245px;       /* remove negative margin */
+   
+    }
+}
+
+  /* Container */
+  .form-container {
+    display: flex;
+    flex-direction: column; /* Always stack on mobile */
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px; /* Mobile-friendly max width */
+    padding: 20px;
+  }
+  /* Mobile view for devices with width <= 480px */
+@media screen and (max-width: 480px) {
+    .form-container {
+
+        margin-top: -225px;     /* avoid negative top margin */
+
+    }
+}
+
+  /* Right Form Section */
+  .form-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .form-section h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    color: #333;
+  }
+
+  /* Input group styling */
+  .input-grp {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 6px;
+    border: 2px solid #efefef;
+    overflow: hidden;
+    transition: 0.3s ease;
+  }
+
+  .input-grp:focus-within {
+    border-color: #0077b6;
+    box-shadow: 0 0 5px rgba(0,160,227,0.5);
+  }
+
+  .input-grp span {
+    background: #00a0e3;
+    color: white;
+    padding: 8px;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 35px;
+  }
+
+  .input-grp input {
+    border: none;
+    outline: none;
+    padding: 10px;
+    flex: 1;
+    font-size: 0.95rem;
+  }
+
+  /* Checkbox container */
+  .checkbox-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.8rem;
+    line-height: 1.2rem;
+    margin: 5px 0;
+  }
+
+  /* Submit Button */
+  .submit-button {
+    display: block;
+    width: 100%;
+    background: linear-gradient(to bottom, #024a78, #0086c9);
+    color: white;
+    font-size: 1rem;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+
+  .submit-button:hover {
+    background: linear-gradient(to bottom, #06639d, #0292da);
+  }
+
+  /* Extra Small Screens (≤400px) */
+  @media (max-width: 400px) {
+    .form-section h2 {
+      font-size: 1.2rem;
+    }
+    .input-grp input {
+      font-size: 0.85rem;
+      padding: 8px;
+    }
+    .checkbox-container {
+      font-size: 0.75rem;
+    }
+    .submit-button {
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+  }
+</style>
+
+<div class="page-wrapper">
+  <div class="form-container">
+    <div class="form-section">
+      <h2>Apply For Business Loan</h2>
+
+      <div class="input-grp">
+        <span>👤</span>
+        <input type="text" placeholder="Full Name" required>
+      </div>
+
+      <div class="input-grp">
+        <span>+91</span>
+        <input type="tel" placeholder="Mobile Number" required>
+      </div>
+
+      <div class="input-grp">
+        <span>📍</span>
+        <input type="text" placeholder="City" required>
+      </div>
+
+      <div class="input-grp">
+        <span>₹</span>
+        <input type="number" placeholder="Monthly Income" required>
+      </div>
+
+      <div class="input-grp">
+        <span>₹</span>
+        <input type="number" placeholder="Loan Amount" required>
+      </div>
+
+      <div class="checkbox-container">
+        <input type="checkbox" required>
+        <label>I authorize Apnarupee and its partners to contact me. This overrides my number being in the NDNC registry.</label>
+      </div>
+
+      <button class="submit-button">Apply</button>
+    </div>
+  </div>
+</div>
+
+<!-- Loan Info Section -->
+<!-- Redesigned Loan Info Section -->
+<section class="loan-section">
+  <div class="loan-container">
+    <!-- Vertical Tabs -->
+    <div class="loan-tabs">
+      <a href="index.html" class="loan-tab active">🏠 Home Loan</a>
+      <a href="loan-against-property.html" class="loan-tab">🏡 Loan Against Property</a>
+      <a href="business-loan.html" class="loan-tab">🏢 Business Loan</a>
+      <a href="personal-loan.html" class="loan-tab">👤 Personal Loan</a>
+      <a href="#" class="loan-tab">🏅 Gold Loan</a>
+    </div>
+
+    <!-- Loan Content -->
+    <div class="loan-content">
+      <h2 class="loan-title">Personal Loan</h2>
+      <p>Most Indian households opt for <strong>personal loans</strong> when faced with a financial emergency.</p>
+      <p>These loans are commonly used for purposes such as building a house, buying a vehicle, funding children’s higher education, or covering medical expenses.</p>
+      <p>With the rising cost of living, an increasing number of consumers are also using personal loans for big-ticket purchases and converting them into <strong>equated monthly instalments (EMIs)</strong> to manage their cash flow better.</p>
+      <p>Personal loans serve as a reliable financial tool to bridge any shortfall, ensuring households can meet important life goals without delay.</p>
+
+    </div>
+  </div>
+</section>
+
+
+<style>
+  
+/* ---------- Section ---------- */
+.loan-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- Container Layout ---------- */
+.loan-container {
+  display: flex;
+  gap: 25px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Vertical Tabs ---------- */
+.loan-tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 220px;
+  background: #f6f8fb;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.03);
+}
+
+.loan-tab {
+  display: block;
+  padding: 12px 15px;
+  font-weight: 600;
+  color: #0077b6;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  background: #fff;
+  text-align: left;
+}
+
+.loan-tab:hover {
+  background: #e3f2fd;
+  color: #023e8a;
+}
+
+.loan-tab.active {
+  background: linear-gradient(135deg, #0077b6, #00b4d8);
+  color: white;
+  box-shadow: 0 3px 8px rgba(0, 119, 182, 0.3);
+}
+
+/* ---------- Loan Content ---------- */
+.loan-content {
+  flex: 1;
+  min-width: 280px;
+  color: #333;
+}
+
+.loan-title {
+  font-size: 2rem;
+  color: #023e8a;
+  margin-bottom: 15px;
+}
+
+/* ---------- Cards ---------- */
+.loan-card {
+  background: #ffffff;
+  border: 1px solid #e3e3e3;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.loan-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.loan-card h3 {
+  margin-bottom: 8px;
+  color: #03045e;
+}
+
+.loan-card.benefits ul {
+  padding-left: 20px;
+}
+
+.loan-card.benefits li {
+  margin: 5px 0;
+  color: #0077b6;
+  font-weight: 500;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .loan-container {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .loan-tabs {
+    flex-direction: row;
+    overflow-x: auto;
+    min-width: 100%;
+    padding: 10px;
+    gap: 8px;
+    background: #f6f8fb;
+    border-radius: 10px;
+  }
+
+  .loan-tab {
+    flex-shrink: 0;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 10px 12px;
+  }
+}
+</style>
+
+
+
+<style>
+/* ======================
+   Popup Overlay & Form
+====================== */
+.loan-popup-overlay {
   position: fixed;
   top: 0;
   left: 0;
@@ -261,12 +608,11 @@
   z-index: 1000;
 }
 
-.popup-overlay:target {
+.loan-popup-overlay:target {
   display: flex;
 }
 
-/* Popup Box */
-.popup {
+.loan-popup-box {
   background: #fff;
   padding: 30px;
   border-radius: 10px;
@@ -274,11 +620,10 @@
   width: 90%;
   position: relative;
   box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
-  animation: fadeIn 0.3s ease-in-out;
+  animation: loanFadeIn 0.3s ease-in-out;
 }
 
-/* Close Button */
-.close-btn {
+.loan-close-btn {
   position: absolute;
   top: 8px;
   right: 12px;
@@ -288,21 +633,20 @@
   font-weight: bold;
 }
 
-/* Form Styles */
-.loan-form {
+.business-loan-form {
   background: #fff;
   padding: 0;
   border-radius: 8px;
   width: 100%;
 }
 
-h2 {
+.loan-title {
   text-align: center;
   margin-bottom: 20px;
   color: #333;
 }
 
-.input-group {
+.loan-input-group {
   display: flex;
   align-items: center;
   margin-bottom: 15px;
@@ -311,18 +655,17 @@ h2 {
   overflow: hidden;
 }
 
-.icon {
+.loan-icon {
   background-color: #00a0e3;
   color: white;
   padding: 10px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   min-width: 40px;
-  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.input-group input {
+.loan-input-group input {
   flex: 1;
   border: none;
   outline: none;
@@ -330,7 +673,7 @@ h2 {
   font-size: 14px;
 }
 
-.checkbox {
+.loan-checkbox {
   display: flex;
   align-items: flex-start;
   margin: 10px 0 15px;
@@ -338,12 +681,12 @@ h2 {
   color: #333;
 }
 
-.checkbox input {
+.loan-checkbox input {
   margin-right: 8px;
   margin-top: 3px;
 }
 
-.btn {
+.loan-btn {
   display: block;
   width: 100%;
   background-color: #024a78;
@@ -355,161 +698,1043 @@ h2 {
   border-radius: 4px;
 }
 
-.btn:hover {
+.loan-btn:hover {
   background-color: #0086c9;
 }
 
-/* Animation */
-@keyframes fadeIn {
+@keyframes loanFadeIn {
   from { opacity: 0; transform: scale(0.95); }
   to { opacity: 1; transform: scale(1); }
 }
+
+/* ======================
+   Loan Info Section
+====================== */
+.loan-info-section {
+  background: #f8f9fc;
+  padding: 40px;
+  margin-top: 50px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+  font-family: Arial, sans-serif;
+}
+
+.loan-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.tab-btn {
+  background: #ffffff;
+  border: 2px solid #007bff;
+  color: #007bff;
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  min-width: 120px;
+}
+
+.tab-btn:hover {
+  background: #007bff;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,123,255,0.2);
+}
+
+.tab-btn.active {
+  background: #007bff;
+  color: #fff;
+}
+
+.loan-content h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.loan-content h4 {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #007bff;
+}
+
+.loan-content p {
+  color: #444;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.loan-content ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.loan-content ul li {
+  margin-bottom: 5px;
+  color: #555;
+}
+
+/* ======================
+   Responsive Design
+====================== */
+@media (max-width: 768px) {
+  .loan-popup-box {
+    transform: translateY(0);
+    max-width: 95%;
+    width: 95%;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .loan-info-section {
+    padding: 20px;
+    margin-top: 30px;
+  }
+
+  .loan-tabs {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .tab-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  .loan-content h3 {
+    font-size: 18px;
+  }
+
+  .loan-content h4 {
+    font-size: 16px;
+  }
+
+  .loan-content p, 
+  .loan-content ul li {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 480px) {
+  .loan-popup-box {
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .loan-info-section {
+    padding: 15px;
+  }
+
+  .tab-btn {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .loan-content h3 {
+    font-size: 16px;
+  }
+}
 </style>
-          </div>
-        </div>
-        <!-- /col -->
+
+
+
+
+<!-- Redesigned Loan Info Section -->
+<section class="loan-section">
+
+
+  <div class="loan-details">
+
+    <section class="loan-doc-section">
+  <div class="loan-doc-wrapper">
+    <h2>📑 Personal Loan Documents</h2>
+    <p class="loan-doc-subtitle">KYC and Income Documents required for Personal Loan</p>
+
+    <div class="loan-doc-grid">
+      <div class="loan-doc-key">Form</div>
+      <div class="loan-doc-value">Signed Application Form with a Photograph</div>
+
+      <div class="loan-doc-key">Identity Proof</div>
+      <div class="loan-doc-value">Aadhaar Card / PAN Card / Driving License / Voter ID Card / Passport</div>
+
+      <div class="loan-doc-key">Age Proof</div>
+      <div class="loan-doc-value">Birth Certificate / Voter ID Card / School or College Leaving Certificate</div>
+
+      <div class="loan-doc-key">Address Proof</div>
+      <div class="loan-doc-value">Passport / Aadhaar Card / Voter ID Card / Landline Bill / Registered Rent Agreement / Driving License / Bank Statement / Passbook / Utility Bill</div>
+
+      <div class="loan-doc-key">Income Proof</div>
+      <div class="loan-doc-value">ITR Forms, Form 16, Last 6 Months Salary Slips, and Bank Statements</div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .loan-doc-section {
+    background: #f4f7fa;
+    padding: 40px 20px;
+  }
+
+  .loan-doc-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .loan-doc-wrapper h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 15px;
+  }
+
+  .loan-doc-subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 20px;
+  }
+
+  .loan-doc-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px;
+  }
+
+  .loan-doc-key {
+    background: #eef3f7;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #2c3e50;
+    border: 1px solid #ddd;
+  }
+
+  .loan-doc-value {
+    background: #fdfdfd;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    color: #34495e;
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .loan-doc-grid {
+      grid-template-columns: 1fr;
+    }
+    .loan-doc-key {
+      margin-bottom: 5px;
+    }
+  }
+</style>
+
+
+
+<h3 class="loan-subtitle">KYC and Income Documents required for Personal Loan – categorized for different applicants</h3>
+          <h3 class="loan-subtitle">1. For Salaried Employees</h3>
+          
+    
+    <p class="loan-desc"><ul>
+        <li>‣ Signed application form along with a photograph</li>
+        <li>‣ Identity proof (Aadhaar Card, PAN Card, Voter ID Card, Passport)</li>
+        <li>‣ Address proof (Passport, Utility Bills - electricity, gas, water, telephone, Driving License)</li>
+        <li>‣ Age proof (School/College Leaving Certificate, Birth Certificate, Voter ID Card)</li>
+        <li>‣ Income proof (ITR Forms, Form 16, Last 6 Months Salary Slips, Bank Statements)</li>
+      </ul> </p>
+
+
+    <h3 class="loan-subtitle">2. For Self-Employed Individuals</h3>
+    
+    <p class="loan-desc"><ul>
+        <li>‣ Signed application form along with a photograph</li>
+        <li>‣ Identity proof (Aadhaar Card, PAN Card, Voter ID Card, Passport)</li>
+        <li>‣ Age proof (School/College Leaving Certificate, Birth Certificate, Voter ID Card)</li>
+        <li>‣ Address proof (Passport, Utility Bills - electricity, gas, water, telephone, Driving License)</li>
+        <li>‣ Income proof (ITR Forms, Form 16, Last 6 Months Salary Slips, Bank Statements)</li>
+        <li>‣ Proof of business existence (Partnership Deed, Certificate of Practice, Registration Certificate, PAN of Business)</li>
+      </ul></p>
+
+      <h3 class="loan-subtitle">3. For NRI Applicants</h3>
+          <p class="loan-desc"><ul>
+        <li>‣ Signed application form along with a photograph</li>
+        <li>‣ Identity proof (Aadhaar Card, PAN Card, Voter ID Card, Passport)</li>
+        <li>‣ Address proof (Passport, Utility Bills - electricity, gas, water, telephone, Driving License)</li>
+        <li>‣ Age proof (School/College Leaving Certificate, Birth Certificate, Voter ID Card)</li>
+        <li>‣ Income proof (ITR Forms, Form 16, Last 6 Months Salary Slips, Bank Statements of last 12 months – Indian & International)</li>
+        <li>‣ Passport & Visa copy</li>
+        <li>‣ Power of Attorney (attested by local authorities if applicant is in India)</li>
+        <li>‣ All salary-related documents must be submitted in English</li>
+      </ul> </p>
+
+
+    <h3 class="loan-subtitle">4. For Pensioners</h3>
+    
+    <p class="loan-desc"><ul>
+        <li>‣ Signed application form along with a photograph</li>
+        <li>‣ Identity proof (Aadhaar Card, PAN Card, Voter ID Card, Passport)</li>
+        <li>‣ Address proof (Passport, Utility Bills - electricity, gas, water, telephone, Driving License – not older than last 3 months)</li>
+        <li>‣ Age proof (School/College Leaving Certificate, Birth Certificate, Voter ID Card)</li>
+        <li>‣ Income proof (ITR Forms / Form 16 of last 2 years, Last 6 Months Pension Slips, Bank Statements)</li>
+      </ul></p>
+
+
+
+      <section class="loan-rate-section">
+  <div class="loan-rate-container">
+    <h2>🏦 Personal Loan Interest Rates</h2>
+    <p class="rate-subtext">Compare top banks and choose the best personal loan for you</p>
+
+    <div class="loan-rate-grid">
+      <div class="loan-rate-card">
+        <h3>HDFC Bank</h3>
+        <p><span>Interest Rate:</span> 10.49%</p>
+      </div>
+
+      <div class="loan-rate-card">
+        <h3>Axis Bank</h3>
+        <p><span>Interest Rate:</span> 10.49%</p>
+      </div>
+
+      <div class="loan-rate-card">
+        <h3>ICICI Bank</h3>
+        <p><span>Interest Rate:</span> 10.99%</p>
+      </div>
+
+      <div class="loan-rate-card">
+        <h3>SBI Bank</h3>
+        <p><span>Interest Rate:</span> 9.60%</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .loan-rate-section {
+    background: #f4f7fa;
+    padding: 40px 20px;
+  }
+
+  .loan-rate-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .loan-rate-container h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 10px;
+  }
+
+  .rate-subtext {
+    text-align: center;
+    color: #555;
+    margin-bottom: 25px;
+  }
+
+  /* Grid Layout for Desktop */
+  .loan-rate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  /* Card Style */
+  .loan-rate-card {
+    background: #f8fafc;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .loan-rate-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  }
+
+  .loan-rate-card h3 {
+    color: #34495e;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+  }
+
+  .loan-rate-card p {
+    font-size: 1rem;
+    color: #333;
+    margin: 0;
+  }
+
+  .loan-rate-card p span {
+    font-weight: bold;
+    color: #2c3e50;
+  }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .loan-rate-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .loan-rate-card {
+      text-align: left;
+    }
+  }
+</style>
+
+
+
+
+              <div class="loan-card">
+        <h5>Frequently Asked Questions (FAQ) – Personal Loan</h5>
+      </div>
+    <h3 class="loan-subtitle">Q. What is a personal loan?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> A personal loan is an unsecured loan offered by a bank or NBFC to meet your personal financial needs.
+It is approved based on factors like income, credit history, employment status, and repayment capacity.
+Unlike home or car loans, no collateral is required. However, this also means interest rates are higher.
+Missing EMIs or defaulting can hurt your credit score and affect future loan or credit card approvals.</p>
+
+
+<h3 class="loan-subtitle">Q. What can a personal loan be used for?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> You can use it for any personal expense, such as:</p>
+        <ul>
+        <li>‣ Home renovation</li>
+        <li>‣ Wedding costs</li>
+        <li>‣ Education fees</li>
+        <li>‣ Travel or vacations</li>
+        <li>‣ Buying gadgets or appliances</li>
+        <li>‣ Medical emergencies</li>
+        <li>‣ Business investment or car repairs</li>
+      </ul>
+      <p class="loan-desc">Banks do not monitor how you use the loan amount.</p>
+
+      <h3 class="loan-subtitle">Q. What is the eligibility criteria?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Eligibility varies by bank but generally depends on:</p>
+        <ul>
+        <li>‣ <strong>Age:</strong> 21 to 65 years</li>
+        <li>‣ <strong>Income:</strong> Regular and stable income (salaried, self-employed, or professional)</li>
+        <li>‣ <strong>Credit history & employer profile</strong></li>
+        <li>‣ <strong>Repayment capacity</strong></li>
+      </ul>
+
+            <h3 class="loan-subtitle">Q. How quickly is the loan disbursed?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Most personal loans are disbursed within 7 working days after approval.</p>
+    <p class="loan-desc">The money is either:</p>
+        <ul>
+        <li>‣ Credited directly to your bank account, or</li>
+        <li>‣ Given as an account payee cheque/draft.</li>
+      </ul>
+
+                  <h3 class="loan-subtitle">Q. How much can I borrow?</h3>
+    <p class="loan-desc">The amount depends on your income and existing EMIs:</p>
+        <ul>
+        <li>‣ Typically, EMIs cannot exceed <strong>40–50% of your monthly income</strong>.</li>
+        <li>‣ For self-employed applicants, the amount is based on <strong>recent profit & loss statements</strong> and other liabilities.</li>
+      </ul>
+
+        <h3 class="loan-subtitle">Q. Is there a minimum loan amount?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Yes. Most banks have a <strong>minimum loan amount of ₹30,000</strong> (varies by institution).</p>
+
+ 
+            <h3 class="loan-subtitle">Q. How do I choose the right bank/NBFC?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Compare different lenders based on:</p>
+        <ul>
+        <li>‣ Interest rates</li>
+        <li>‣ Loan tenure</li>
+        <li>‣ Processing fees</li>
+        <li>‣ Customer service and repayment flexibility</li>
+      </ul>
+
+
+      <h3 class="loan-subtitle">Q. How do banks decide the maximum loan amount?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Banks consider:</p>
+        <ul>
+        <li>‣ <strong>Credit score (closer to 900 is best)</strong></li>
+        <li>‣ <strong>Income & existing liabilities</strong></li>
+        <li>‣ <strong>Repayment history</strong></li>
+      </ul>
+      <p class="loan-desc">A high credit score and lower outstanding debts increase your eligibility and loan amount.</p>
+
+
+        <h3 class="loan-subtitle">Q. Should I always choose the lowest EMI?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Not always.</p>
+    <p class="loan-desc">A lower EMI often means a longer tenure, which increases <strong>total interest paid</strong>.</p>
+    <p class="loan-desc">Use an <strong>EMI calculator</strong> to check your interest outgo before deciding.</p>
+ 
+                  <h3 class="loan-subtitle">Q. What are the interest rates?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Personal loans have higher rates compared to secured loans.</p>
+    <p class="loan-desc">Currently, leading banks offer rates starting at <strong>10.50% p.a.</strong></p>
+    <p class="loan-desc">Your exact rate depends on:</p>
+        <ul>
+        <li>‣ Credit score</li>
+        <li>‣ Income</li>
+        <li>‣ Loan amount & tenure</li>
+        <li>‣ Relationship with the bank</li>
+      </ul>
+
+
+
+        <h3 class="loan-subtitle">Q. Are there extra charges?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Yes, there are some common charges applicable on personal loans. Lenders usually charge a <strong>Yes, there are some common charges applicable on personal loans. Lenders usually charge a processing fee ranging from 1–2% of the loan amount, which may sometimes be waived for existing customers. Additionally, if you choose to repay your loan early, <strong>prepayment or foreclosure charges</strong> are applied, typically between 1–5% of the outstanding loan amount.</strong> ranging from 1–2% of the loan amount, which may sometimes be waived for existing customers. Additionally, if you choose to repay your loan early, prepayment or foreclosure charges are applied, typically between 1–5% of the outstanding loan amount.</p>
+       
+
+        <h3 class="loan-subtitle">Q. Fixed vs. Floating interest rate – what’s the difference?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> The difference between fixed and floating interest rates lies in how your EMIs are calculated. With a <strong>fixed interest rate</strong>, your EMI amount remains the same throughout the entire loan tenure, making it predictable and easy to plan your finances. In contrast, a <strong>floating interest rate</strong> follows the reducing balance method, meaning your EMIs gradually decrease over time as interest is charged only on the outstanding principal amount.</p>
+    
+        <h3 class="loan-subtitle">Q. Reducing vs. Flat Interest Rate – what’s the difference?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> The difference between reducing and flat interest rates is in how the interest is calculated. Under the reducing balance method, interest is charged only on the outstanding principal amount, which decreases as you repay the loan, helping you save money over time. In contrast, a flat interest rate charges interest on the entire loan amount for the full tenure, making it more expensive as the interest payable does not reduce even after partial repayments.</p>
+        
+
+      <h3 class="loan-subtitle">Q. Can I apply jointly with my spouse?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Yes, you can apply for a personal loan jointly with a spouse or parent. Applying jointly increases your combined eligibility, which can help you qualify for a higher loan amount. However, if either applicant has a poor credit history, it may reduce the chances of loan approval.<strong>Yes, there are some common charges applicable on personal loans. Lenders usually charge a processing fee ranging from 1–2% of the loan amount, which may sometimes be waived for existing customers. Additionally, if you choose to repay your loan early, <strong>prepayment or foreclosure charges</strong> are applied, typically between 1–5% of the outstanding loan amount.</strong> ranging from 1–2% of the loan amount, which may sometimes be waived for existing customers. Additionally, if you choose to repay your loan early, prepayment or foreclosure charges are applied, typically between 1–5% of the outstanding loan amount.</p>
+       
+
+        <h3 class="loan-subtitle">Q. Can I prepay my loan?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Yes, most banks allow prepayment after a minimum number of EMIs.
+Some may not allow partial prepayment. Prepayment charges may apply.</p>
+    
+
+
+        <h3 class="loan-subtitle">Q. What are the key documents required when applying for a loan?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> While documentation requirements may vary by lender, you will generally need:</p>
+               <ul>
+        <li>‣ <strong>Income proof </strong>– Salary slips for salaried individuals, or acknowledged ITR for self-employed applicants.</li>
+        <li>‣ <strong>Address proof</strong> – Passport, utility bills (electricity, gas, water, or telephone), or driving license.</li>
+        <li>‣ <strong>Identity proof</strong> – Aadhaar card, PAN card, voter ID, or passport.</li>
+        <li>‣ <strong>Professional proof</strong> – Certified copies of degree/licence (for self-employed professionals).</li>
+      </ul>
+
+
+        <h3 class="loan-subtitle">Q. How do I repay a loan?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Loans are typically repaid through EMIs. You can pay via post-dated cheques (PDC) or provide a mandate for automatic payment through the Electronic Clearing Services (ECS) system.</p>
+
+        <h3 class="loan-subtitle">Q. What are prepayment or foreclosure charges?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> If you choose to repay your loan before the completion of its tenure, a prepayment/foreclosure fee is charged. This usually ranges between 1–2% of the outstanding principal, though some banks may charge more.</p>
+        
+
+      <h3 class="loan-subtitle">Q. What is the difference between part payment, prepayment, and preclosure?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Yes, you can apply for a personal loan jointly with a spouse or parent. Applying jointly increases your combined eligibility, which can help you qualify for a higher loan amount. However, if either applicant has a poor credit history, it may reduce the chances of loan approval.<strong>Yes, there are some common charges applicable on personal loans. Lenders usually charge a processing fee ranging from 1–2% of the loan amount, which may sometimes be waived for existing customers. Additionally, if you choose to repay your loan early, <strong>prepayment or foreclosure charges</strong> are applied, typically between 1–5% of the outstanding loan amount.</strong> ranging from 1–2% of the loan amount, which may sometimes be waived for existing customers. Additionally, if you choose to repay your loan early, prepayment or foreclosure charges are applied, typically between 1–5% of the outstanding loan amount.</p>
+       <ul>
+        <li>‣ <strong>Part payment </strong>– Paying an amount less than the total outstanding principal before it becomes due.</li>
+        <li>‣ <strong>Prepayment</strong> – Paying a significant part of the outstanding loan ahead of schedule. Charges usually range between 2–5% of the outstanding amount, and many banks allow it only after a minimum number of EMIs have been paid.</li>
+        <li>‣ <strong>Preclosure</strong> – Paying off the entire outstanding loan before the tenure ends. Charges are similar to prepayment (2–5%).</li>
+      </ul> 
+
+        <h3 class="loan-subtitle">Q. What is the loan approval process?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Approval is at the discretion of the bank’s sanctioning officer and depends on the lender’s eligibility criteria. The process usually takes 48 hours to 2 weeks. Once verification is complete and the loan is sanctioned, the amount is generally disbursed within 7 working days.</p>
+    
+        <h3 class="loan-subtitle">Q. What happens if I default on EMIs?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> If you miss EMIs, the lender will first attempt to recover dues through reminders or recovery agents. Continued non-payment will result in your account being marked as a default, which will negatively impact your credit score and make it difficult to get future loans or credit cards.</p>
+  
+
+
+
+
+        <h3 class="loan-subtitle">Q. Are there tax benefits on personal loans?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Personal loans usually do not offer tax benefits. However, if the loan is taken for home renovation or down payment, you may claim a tax deduction under Section 24 of the Income Tax Act – but only on the interest component, not the principal. Proper receipts are required.</p>
+  
+
+    <h3 class="loan-subtitle">Q. What is a balance transfer offer?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> A balance transfer lets you shift your outstanding loan amount from your current lender to another lender offering a lower interest rate. The new lender pays off your existing loan, and you repay them under the new terms. Processing fees and transfer charges may apply.</p>
+       
+
+        <h3 class="loan-subtitle">Q. Why do initial EMIs contribute little to principal repayment?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> In the early stages of repayment, a major portion of your EMI goes toward interest, a process known as front-loading. As time passes and the outstanding principal decreases, a larger share of the EMI goes toward repaying the principal.</p>
+    
+        <h3 class="loan-subtitle">Q. What is the difference between a personal loan and a loan against a credit card?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> A credit card loan is a pre-approved offer available only to specific cardholders and does not require additional documentation. A personal loan, on the other hand, can be applied for with any lender and involves document submission and eligibility checks.</p>
+  
+
+
+        <h3 class="loan-subtitle">Q. What is a credit report and score?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> A credit report is a record of your credit history maintained by agencies like CIBIL TransUnion, Experian, and Equifax. Your credit score (usually on a scale up to 900) reflects your repayment track record. Lenders use it to assess your eligibility for loans.</p>
+    
+        <h3 class="loan-subtitle">Q. How does a higher credit score help?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> A higher credit score (750 or above) improves your chances of loan approval and allows you to negotiate benefits such as lower interest rates, higher loan amounts, and processing fee waivers.</p>
+  
+
+
+
+
+        <h3 class="loan-subtitle">Q. Are the required documents the same for all lenders?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> The basic documents (application form, identity proof, address proof, age proof, and income proof) remain the same across lenders. However, self-employed applicants may also need to submit documents like partnership deed, business registration certificate, and business PAN card as proof of business existence.</p>
+  
+
+    <h3 class="loan-subtitle">Q. What income proofs are valid for personal loans?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> A balance transfer lets you shift your outstanding loan amount from your current lender to another lender offering a lower interest rate. The new lender pays off your existing loan, and you repay them under the new terms. Processing fees and transfer charges may apply.</p>
+      <ul>
+        <li>‣ <strong>For salaried individuals </strong>– Form 16 (last two years), last 6 months’ salary slips, and bank statements.</li>
+        <li>‣ <strong>For self-employed individuals</strong> – Last two years’ ITRs and last 6 months’ bank statements.</li>
+              </ul> 
+
+        <h3 class="loan-subtitle">Q. What is the age limit to get a personal loan?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> The minimum age is 21 years, and the maximum is 65 years at the time of loan maturity.</p>
+    
+        <h3 class="loan-subtitle">Q. Is proof of income mandatory for a personal loan?</h3>
+    <p class="loan-desc"><strong>Ans.</strong> Yes, proof of income is mandatory as personal loans are unsecured. Lenders use income documents to assess your repayment capacity and minimize risk.</p>
+  
+
+
+
+
+
+       <div class="loan-card">
+        <h5>Personal Loan News – July 2021</h5>
+      </div>
+    <h3 class="loan-subtitle">August 1, 2021 – Special HDFC Bank Offer for Government Employees</h3>
+    <p class="loan-desc">HDFC Bank launched its special Freedom Dhamaka Offer for government employees, providing personal loans at interest rates starting from 10.25%. This offer was valid until August 15, 2021.</p>
+  
+        <h3 class="loan-subtitle">July 27, 2021 – Google Updates Policy for Personal Loan Apps</h3>
+    <p class="loan-desc">Google directed all personal loan apps operating in India to submit a declaration form confirming that they act as intermediaries for registered NBFCs or banks. These apps were required to submit relevant documentation, including licenses, by September 15, 2021, to remain listed on the Google Play Store.</p>
+      
+
+        <h3 class="loan-subtitle">July 23, 2021 – RBI Revises Personal Loan Limit for Board Directors</h3>
+    <p class="loan-desc">The Reserve Bank of India (RBI) revised the maximum personal loan limit for board directors and their families, increasing it from ₹25 lakh to ₹5 crore.</p>
+ 
+<h3 class="loan-subtitle">July 16, 2021 – Bank of Baroda IFSC Code Update</h3>
+    <p class="loan-desc">Bank of Baroda announced that the IFSC codes of the erstwhile Vijaya Bank and Dena Bank were discontinued from March 1, 2021. Customers were advised to apply for new cheque books with updated MICR codes.</p>
+  
+        <h3 class="loan-subtitle">July 16, 2021 – Union Bank of India IFSC Code Update</h3>
+    <p class="loan-desc">Union Bank of India (UBI) informed customers that the IFSC codes of the merged Andhra Bank and Corporation Bank branches were changed effective July 1, 2021. Customers were asked to obtain new cheque books reflecting the updated IFSC and MICR codes.</p>
+           
+  </div>
+</section>
+
+<style>
+/* ---------- General Styling ---------- */
+.loan-section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ---------- Tabs ---------- */
+.loan-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.loan-tab {
+  text-decoration: none;
+  padding: 10px 18px;
+  border: 2px solid #0077b6;
+  border-radius: 25px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #0077b6;
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.loan-tab:hover {
+  background-color: #0077b6;
+  color: #fff;
+}
+
+.active-tab {
+  background-color: #0077b6;
+  color: #fff;
+}
+
+/* ---------- Content Styling ---------- */
+.loan-details {
+  padding: 10px 15px;
+}
+
+.loan-title {
+  font-size: 1.8rem;
+  color: #023e8a;
+  margin-bottom: 10px;
+}
+
+.loan-subtitle {
+  font-size: 1.2rem;
+  margin: 15px 0 5px;
+  color: #03045e;
+}
+
+.loan-desc {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.loan-benefits {
+  margin: 10px 0;
+  padding-left: 20px;
+}
+
+.loan-benefits li {
+  margin: 5px 0;
+  font-size: 1rem;
+  color: #0077b6;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .loan-section {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  .loan-title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .loan-header {
+    justify-content: flex-start;
+    gap: 8px;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .loan-tab {
+    font-size: 0.9rem;
+    padding: 8px 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .loan-tab {
+    font-size: 0.85rem;
+    padding: 7px 12px;
+  }
+
+  .loan-title {
+    font-size: 1.3rem;
+  }
+
+  .loan-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+
+/* ======================
+   Popup Overlay & Form
+====================== */
+.loan-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.loan-popup-overlay:target {
+  display: flex;
+}
+
+.loan-popup-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  max-width: 420px;
+  width: 90%;
+  position: relative;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.2);
+  animation: loanFadeIn 0.3s ease-in-out;
+}
+
+.loan-close-btn {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 28px;
+  color: #333;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.business-loan-form {
+  background: #fff;
+  padding: 0;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.loan-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.loan-input-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.loan-icon {
+  background-color: #00a0e3;
+  color: white;
+  padding: 10px;
+  min-width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loan-input-group input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.loan-checkbox {
+  display: flex;
+  align-items: flex-start;
+  margin: 10px 0 15px;
+  font-size: 13px;
+  color: #333;
+}
+
+.loan-checkbox input {
+  margin-right: 8px;
+  margin-top: 3px;
+}
+
+.loan-btn {
+  display: block;
+  width: 100%;
+  background-color: #024a78;
+  border: none;
+  color: white;
+  padding: 10px 0;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.loan-btn:hover {
+  background-color: #0086c9;
+}
+
+@keyframes loanFadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ======================
+   Loan Info Section
+====================== */
+.loan-info-section {
+  background: #f8f9fc;
+  padding: 40px;
+  margin-top: 50px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
+  font-family: Arial, sans-serif;
+}
+
+.loan-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.tab-btn {
+  background: #ffffff;
+  border: 2px solid #007bff;
+  color: #007bff;
+  font-weight: bold;
+  padding: 10px 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  min-width: 120px;
+}
+
+.tab-btn:hover {
+  background: #007bff;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,123,255,0.2);
+}
+
+.tab-btn.active {
+  background: #007bff;
+  color: #fff;
+}
+
+.loan-content h3 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.loan-content h4 {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #007bff;
+}
+
+.loan-content p {
+  color: #444;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.loan-content ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.loan-content ul li {
+  margin-bottom: 5px;
+  color: #555;
+}
+
+/* ======================
+   Responsive Design
+====================== */
+@media (max-width: 768px) {
+  .loan-popup-box {
+    transform: translateY(0);
+    max-width: 95%;
+    width: 95%;
+    padding: 20px;
+    border-radius: 8px;
+  }
+
+  .loan-info-section {
+    padding: 20px;
+    margin-top: 30px;
+  }
+
+  .loan-tabs {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .tab-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+
+  .loan-content h3 {
+    font-size: 18px;
+  }
+
+  .loan-content h4 {
+    font-size: 16px;
+  }
+
+  .loan-content p, 
+  .loan-content ul li {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 480px) {
+  .loan-popup-box {
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .loan-info-section {
+    padding: 15px;
+  }
+
+  .tab-btn {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .loan-content h3 {
+    font-size: 16px;
+  }
+}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Cta -->
+  <div class="cta-area">
+    <!-- Container -->
+    <div class="container">
+      <!-- row -->
+      <div class="row align-items-center">
         <!-- col -->
-        <div class="col-lg-7 d-lg-block">
-          <div class="hero-1-thumb-15 wow fadeInUp animated" data-wow-delay="0.4s">
-            <img class="img-fluid wow fadeInRight animated" src="images/banner/personal_loan-banner.png" alt="hero-1" />
+        <div class="col-lg-12">
+          <div class="get-start-box">
+            <!-- col -->
+            <div class="col-lg-8">
+              <div class="section-heading">
+                <h5 class="section__meta text-white">#get in touch</h5>
+                <h2 class="section__title">Ready to get started ?</h2>
+              </div>
+            </div>
+            <!-- /col -->
+            <!-- col -->
+            <div class="col-lg-4">
+              <div class="button-shared text-end">
+                <a class="btn cta-btn" href="">
+                  Request Call Back <span class="la la-caret-right"></span>
+                </a>
+              </div>
+            </div>
+            <!-- /col -->
           </div>
         </div>
         <!-- /col -->
       </div>
       <!-- /row -->
     </div>
-    <!-- /container -->
+    <!-- /Container -->
   </div>
-  <!-- /Hero -->
-
-
-<section class="loan-info-section">
-  <div class="loan-tabs">
-    <a href="index.html" class="tab-btn active">Home Loan</a>
-    <a href="loan-against-property.html" class="tab-btn">Loan Against Property</a>
-    <a href="business-loan.html" class="tab-btn">Business Loan</a>
-    <a href="personal-loan.html" class="tab-btn">Personal Loan</a>
-    <a href="#" class="tab-btn">Gold Loan</a>
-  </div>
-
-  <div class="loan-content">
-    <h3>Personal Loan</h3>
-    <p>
-     Most Indian households end up taking personal loans in the event of a financial emergency.
-
-It could be to build a house, or buy a vehicle, or for their children’s higher education, or even in cases of medical contingencies, among other things. Know more about such loans -- the various schemes, the structure, including charges, the drawbacks, the
-
-alternatives, etc., by reading these ET stories.
-    </p>
-    <!-- <p>There are two types of small business loans in India:</p>
-
-    <h4>1. Secured Business Loans:</h4>
-    <p>
-      These loans are taken against some type of personal guarantee or any valuable asset as collateral.
-      A secured business loan is when the individual provides collateral in the form of land, machinery,
-      a house, etc., as security for the loan amount.
-      <strong>This has the added benefit of a lower rate of interest.</strong>
-    </p>
-
-    <h4>2. Unsecured Business Loans:</h4>
-    <p>
-      These loans are given without any collateral. The interest rates are usually higher because of the
-      risk factor involved.
-    </p>
-
-    <h4>Benefits of Business Loan:</h4>
-    <ul>
-      <li>Flexible Tenures</li>
-      <li>Quick Approval</li>
-      <li>Competitive Interest Rates</li>
-    </ul> -->
-  </div>
-</section>
-
-<style>
-  .loan-info-section {
-    background: #f8f9fc;
-    padding: 40px;
-    margin-top: -40px;
-    border-radius: 10px;
-    box-shadow: 0px 4px 12px rgba(0,0,0,0.05);
-    font-family: Arial, sans-serif;
-  }
-
-  .loan-tabs {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 25px;
-  }
-
-  .tab-btn {
-    background: #ffffff;
-    border: 2px solid #007bff;
-    color: #007bff;
-    font-weight: bold;
-    padding: 10px 18px;
-    border-radius: 50px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-  }
-
-  .tab-btn:hover {
-    background: #007bff;
-    color: #fff;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0,123,255,0.2);
-  }
-
-  .tab-btn.active {
-    background: #007bff;
-    color: #fff;
-  }
-
-  .loan-content h3 {
-    font-size: 22px;
-    color: #333;
-    margin-bottom: 10px;
-  }
-
-  .loan-content h4 {
-    margin-top: 20px;
-    font-size: 18px;
-    color: #007bff;
-  }
-
-  .loan-content p {
-    color: #444;
-    line-height: 1.6;
-    margin: 8px 0;
-  }
-
-  .loan-content ul {
-    margin-top: 10px;
-    padding-left: 20px;
-  }
-
-  .loan-content ul li {
-    margin-bottom: 5px;
-    color: #555;
-  }
-</style>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  <!-- /Cta -->
+ 
 
 
     <!-- Footer -->
