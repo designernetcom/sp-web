@@ -78,7 +78,7 @@
                     <a class="nav-link" href="personal-loan.html">Personal Loans</a>
                   </li>
                   <li class="nav-item">
-                    <a class="nav-link" href="">Private Equity</a>
+                    <a class="nav-link" href="private-equity.html">Private Equity</a>
                   </li>
                 </ul>
               </li>
@@ -266,6 +266,23 @@
     background-color: #eaf2fc;
     padding: 15px;
   }
+  /* Medium screens (tablets) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .page-wrapper {
+    min-height: 65vh; /* slightly taller for tablet */
+    padding: 20px;
+  }
+}
+
+/* Small screens (mobiles) */
+@media (max-width: 767px) {
+  .page-wrapper {
+    flex-direction: column; /* stack items vertically */
+    justify-content: flex-start; /* align items from top */
+    min-height: 65vh; /* full screen height */
+    padding: 15px 10px;
+  }
+}
 
   /* Container */
   .form-container {
@@ -278,6 +295,7 @@
     max-width: 450px; /* Mobile-friendly max width */
     padding: 20px;
   }
+  
 
   /* Right Form Section */
   .form-section {
@@ -762,10 +780,10 @@
 
 <style>
 /* --------- Section Styling --------- */
-.business-docs {
+/* .business-docs {
   background: #f8f9fc;
   padding: 30px 15px;
-}
+} */
 
 .docs-container {
   max-width: 1000px;
@@ -994,10 +1012,10 @@ This facility will enable customers to access <strong>banking products and servi
 
 /* ---------- Responsive ---------- */
 @media (max-width: 768px) {
-  .loan-section {
+  /* .loan-section {
     margin: 20px;
     padding: 15px;
-  }
+  } */
 
   .loan-title {
     font-size: 1.5rem;
@@ -1288,41 +1306,7 @@ This facility will enable customers to access <strong>banking products and servi
 </style>
 
 
-  <!-- Cta -->
-  <div class="cta-area">
-    <!-- Container -->
-    <div class="container">
-      <!-- row -->
-      <div class="row align-items-center">
-        <!-- col -->
-        <div class="col-lg-12">
-          <div class="get-start-box">
-            <!-- col -->
-            <div class="col-lg-8">
-              <div class="section-heading">
-                <h5 class="section__meta text-white">#get in touch</h5>
-                <h2 class="section__title">Ready to get started ?</h2>
-              </div>
-            </div>
-            <!-- /col -->
-            <!-- col -->
-            <div class="col-lg-4">
-              <div class="button-shared text-end">
-                <a class="btn cta-btn" href="">
-                  Request Call Back <span class="la la-caret-right"></span>
-                </a>
-              </div>
-            </div>
-            <!-- /col -->
-          </div>
-        </div>
-        <!-- /col -->
-      </div>
-      <!-- /row -->
-    </div>
-    <!-- /Container -->
-  </div>
-  <!-- /Cta -->
+
 
     <!-- Footer -->
   <footer class="footer-style bg-gray-100 pt-200">
@@ -1355,11 +1339,11 @@ This facility will enable customers to access <strong>banking products and servi
               <h3 class="footer-title">Company</h3>
               <div class="footer-link">
                 <ul>
-                  <li><a href="">About Us</a></li>
+                  <li><a href="about-us-1.html">About Us</a></li>
                   <li><a href="">Loan Calculator</a></li>
                   <li><a href="">Blog</a></li>
-                  <li><a href="">Careers</a></li>
-                  <li><a href="">Contact Us</a></li>
+                  <li><a href="careers.html">Careers</a></li>
+                  <li><a href="contact.html">Contact Us</a></li>
                 </ul>
               </div>
             </div>
@@ -1370,11 +1354,11 @@ This facility will enable customers to access <strong>banking products and servi
               <h3 class="footer-title">Loan Services</h3>
               <div class="footer-link">
                 <ul>
-                  <li><a href="">Home Loans</a></li>
-                  <li><a href="">Loan Against Property</a></li>
-                  <li><a href="">Business Loans</a></li>
-                  <li><a href="">Personal Loans</a></li>
-                  <li><a href="">Private Equity</a></li>
+                  <li><a href="index.html">Home Loans</a></li>
+                  <li><a href="loan-against-property.html">Loan Against Property</a></li>
+                  <li><a href="business-loan.html">Business Loans</a></li>
+                  <li><a href="personal-loan.html">Personal Loans</a></li>
+                  <li><a href="private-equity.html">Private Equity</a></li>
                 </ul>
               </div>
               <div></div>
@@ -1468,7 +1452,7 @@ This facility will enable customers to access <strong>banking products and servi
         </div>
       </div>
     </div> -->
-  <div class="social-panel">
+  <!-- <div class="social-panel">
     <div class="social-icons">
       <ul class="social">
         <li>
@@ -1486,7 +1470,7 @@ This facility will enable customers to access <strong>banking products and servi
         </li>
       </ul>
     </div>
-  </div>
+  </div> -->
   <!-- JS -->
 
   <!-- Vendor Js -->
